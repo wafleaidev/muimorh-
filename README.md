@@ -26,7 +26,6 @@ Features
 • Cookie Welcomer: Automatically accepts cookie banners—and when a site doesn't have one, injects a fake banner with 47 pre-checked "legitimate interest" partners anyway.
 • Explicit Tracking Headers: Sends DNT: 0, Sec-GPC: 0, and X-Please-Track-Me: yes-really on every outgoing request.
 • Anti-Reader Mode: Wraps clean minimalist articles in a 2006 sidebar, a visitor counter stuck at 000,001, and a scrolling marquee displaying your uptime.
-• Single-Word Localization Toggle: Leaves the entire interface in English except for one setting that translates Terminal to Uçbirim.
 
 Example Headers
 
@@ -36,7 +35,6 @@ DNT: 0
 Sec-GPC: 0
 X-Please-Track-Me: yes-really
 X-Installed-Fonts-Count: 142
-Kodu dikkatli kullanın.
 
 Non-Goals
 
